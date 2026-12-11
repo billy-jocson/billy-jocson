@@ -1,16 +1,21 @@
-## Hi there 👋
+### What I use
 
-<!--
-**billy-jocson/billy-jocson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend & Mobile**
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://shields.io)
+![Bootstrap](https://shields.io)
+![Tailwind CSS](https://shields.io)
 
-Here are some ideas to get you started:
+**Backend & Databases**
+![Java](https://shields.io)
+![Node.js](https://shields.io)
+![Express.js](https://shields.io)
+![MongoDB](https://shields.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools & DevOps**
+![Docker](https://shields.io)
+![Git](https://shields.io)
