@@ -1,21 +1,10 @@
-### What I use
+## 🛠️ What I Use
 
 **Frontend & Mobile**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://shields.io)
-![Bootstrap](https://shields.io)
-![Tailwind CSS](https://shields.io)
+!HTML5 !CSS3 !JavaScript !TypeScript !React !Flutter !Bootstrap !Tailwind CSS
 
 **Backend & Databases**
-![Java](https://shields.io)
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
+!Java !Node.js !Express.js !MongoDB
 
 **Tools & DevOps**
-![Docker](https://shields.io)
-![Git](https://shields.io)
+!Docker !Git
